@@ -1,0 +1,95 @@
+
+==============================================
+        ELECTRICITY BILL CALCULATOR
+==============================================
+  1. Generate Electricity Bill
+  2. View Electricity Tariff
+  3. Exit
+----------------------------------------------
+Enter your choice (1-3): 2
+
+==============================================
+            ELECTRICITY TARIFF
+==============================================
+Units                      Rate per unit
+----------------------------------------------
+First 100 units            Rs. 1.50
+Next 100 units             Rs. 2.50
+Next 200 units             Rs. 4.00
+Above 400 units            Rs. 6.00
+----------------------------------------------
+Fixed charge added to every bill: Rs. 50.00
+Note: Sample academic rates, not official tariffs.
+==============================================
+
+==============================================
+        ELECTRICITY BILL CALCULATOR
+==============================================
+  1. Generate Electricity Bill
+  2. View Electricity Tariff
+  3. Exit
+----------------------------------------------
+Enter your choice (1-3): abc
+
+Invalid choice! Please enter 1, 2 or 3.
+
+==============================================
+        ELECTRICITY BILL CALCULATOR
+==============================================
+  1. Generate Electricity Bill
+  2. View Electricity Tariff
+  3. Exit
+----------------------------------------------
+Enter your choice (1-3): 7
+
+Invalid choice! Please enter 1, 2 or 3.
+
+==============================================
+        ELECTRICITY BILL CALCULATOR
+==============================================
+  1. Generate Electricity Bill
+  2. View Electricity Tariff
+  3. Exit
+----------------------------------------------
+Enter your choice (1-3): 1
+
+--- Enter Consumer Details ---
+Enter consumer name: Rupayan Mitra
+Enter consumer ID: EB1081
+Enter consumer address: 12, Park Street, Kolkata
+Enter previous meter reading: -5
+Meter reading cannot be negative. Try again.
+Enter previous meter reading: xyz
+Invalid input! Please enter a whole number.
+Enter previous meter reading: 1200
+Enter current meter reading: 1000
+Current reading cannot be less than previous reading (1200). Try again.
+Enter current meter reading: 1450
+
+==============================================
+            ELECTRICITY BILL
+==============================================
+Consumer Name           : Rupayan Mitra
+Consumer ID             : EB1081
+Address                 : 12, Park Street, Kolkata
+----------------------------------------------
+Previous Reading        : 1200
+Current Reading         : 1450
+Units Consumed          : 250
+----------------------------------------------
+Energy Charges          : Rs. 600.00
+Fixed Charges           : Rs. 50.00
+----------------------------------------------
+TOTAL PAYABLE AMOUNT    : Rs. 650.00
+==============================================
+
+==============================================
+        ELECTRICITY BILL CALCULATOR
+==============================================
+  1. Generate Electricity Bill
+  2. View Electricity Tariff
+  3. Exit
+----------------------------------------------
+Enter your choice (1-3): 3
+
+Thank you for using the Electricity Bill Calculator.
